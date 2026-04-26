@@ -1,0 +1,5 @@
+# AI Complaint Triage System - Requirements
+
+streamlit
+openai
+python-dotenv
